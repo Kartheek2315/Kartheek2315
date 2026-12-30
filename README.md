@@ -61,7 +61,7 @@ and evaluation.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
-### 🍳 [Recipe Finder Dataset Generator](https://github.com/Kartheek2315/Recipe-finder)
+### 🍳 [Recipe Finder ](https://github.com/Kartheek2315/Recipe-finder)
 Generates a structured 1,000-row recipe dataset with cuisine, meal type,
 difficulty, cooking time, ingredients and calories — ready for analysis and
 recommendation experiments.
